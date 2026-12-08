@@ -43,7 +43,7 @@ Python-Desktop-Calculator/
 
 1. Install Python
 
-Download Python 3 from:
+Download Python from:
 
 https://www.python.org/downloads/
 
