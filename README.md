@@ -6,7 +6,7 @@ A modern, user-friendly desktop calculator application developed using Python an
 
 - Project Name: Python Calculator
 - Developer: Hemanth M
-- Programming Language: Python 
+- Programming Language: Python 3
 - GUI Framework: Tkinter
 - Application Type: Desktop GUI Application
 - Platform: Windows, Linux and macOS (with Python and Tkinter installed)
@@ -41,9 +41,9 @@ Python-Desktop-Calculator/
 
 # Installation and Setup
 
-1. Install Python
+1. Install Python 3
 
-Download Python from:
+Download Python 3 from:
 
 https://www.python.org/downloads/
 
