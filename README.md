@@ -1,6 +1,6 @@
 # Python Calculator
 
-**Author:** Hemanth M.  
+**Author:** Hemanth M  
 **Project type:** Beginner Python project
 
 ## Description
