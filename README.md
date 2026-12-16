@@ -49,7 +49,7 @@ https://www.python.org/downloads/
 
 2. Clone the Repository
 
-git clone https://github.com/Hemanthhemu7/hemanthemu7.github.io.git
+git clone https://github.com/Hemanthhemu7/hemanthhemu7.github.io
 
 3. Open the Project Folder
 
