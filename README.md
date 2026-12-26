@@ -1,87 +1,28 @@
-# Python Calculator
+# Hemanth M — Personal Portfolio
 
-A modern, user-friendly desktop calculator application developed using Python and Tkinter. This application provides a graphical user interface (GUI) with interactive buttons, real-time input, and basic mathematical operations.
+My personal portfolio website hosted on **GitHub Pages**, showcasing my web applications and Python command-line projects.
 
-# Project Information
+**Live Site:** [https://hemanthhemu7.github.io](https://hemanthhemu7.github.io)
 
-- Project Name: Python Calculator
-- Developer: Hemanth M
-- Programming Language: Python 3
-- GUI Framework: Tkinter
-- Application Type: Desktop GUI Application
-- Platform: Windows, Linux and macOS (with Python and Tkinter installed)
+## Highlights
 
-# Features
+- Responsive dark-theme portfolio built with pure HTML5, CSS3, and vanilla JavaScript
+- Interactive project filtering (`All`, `Web Apps`, `Python CLI`) and live keyword search
+- Direct links to live demos and source repositories for all projects
+- Accessible focus states and reduced-motion support
 
-- Modern graphical user interface
-- Addition, subtraction, multiplication and division
-- Percentage operation
-- Clear and delete functionality
-- Keyboard input support
-- Error handling for invalid expressions
-- Division-by-zero protection
-- Responsive calculator buttons
-- Easy-to-use desktop interface
+## Featured Projects
 
-# Technologies Used
+- **Web Apps:** IT Help Desk Management System, TaskFlow (Task Manager), Job Application Tracker, Student Management Web App
+- **Python CLI:** Python Expense Tracker, Student Management System, [Python Calculator](https://github.com/Hemanthhemu7/python-calculator)
 
-Technology| Purpose
-Python | Core programming
-Tkinter| Desktop GUI
-AST| Safe expression evaluation
-Operator| Mathematical operations
+## Author
 
-# Project Structure
+**Hemanth M** — Final-year BCA Student, Sapient College Of Commerce And Management, University of Mysore
 
-Python-Desktop-Calculator/
-│
-├── calculator.py
-├── README.md
-└── LICENSE
+- GitHub: [github.com/Hemanthhemu7](https://github.com/Hemanthhemu7)
+- Email: [hemanthhemu7406@gmail.com](mailto:hemanthhemu7406@gmail.com)
 
-# Installation and Setup
+## License
 
-1. Install Python 3
-
-Download Python 3 from:
-
-https://www.python.org/downloads/
-
-2. Clone the Repository
-
-git clone https://github.com/Hemanthhemu7/hemanthhemu7.github.io
-
-3. Open the Project Folder
-
-cd hemanthemu7.github.io
-
-4. Run the Application
-
-python calculator.py
-
-Alternatively, open "calculator.py" in Python IDLE or Visual Studio Code and run the program.
-
-Note: Tkinter is included with many standard Python installations. Some Linux installations may require installing it separately.
-
-# Application Interface
-
-The application provides a desktop window with a calculator display and interactive buttons for performing mathematical calculations.
-
-# Learning Outcomes
-
-- Python object-oriented programming
-- Desktop GUI development
-- Event handling
-- Exception handling
-- Mathematical operations
-- Working with Python libraries
-
-# Developer
-
-Hemanth M
-
-Python Developer | Beginner Software Developer
-
-# License
-
-This project is available for educational and personal use under the MIT License.
+This project is licensed under the [MIT License](LICENSE).
