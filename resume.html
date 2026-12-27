@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hemanth M — Resume</title>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --border: #cbd5e1;
+      --bg: #f1f5f9;
+      --paper: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+      font-size: 13.5px;
+      padding: 24px 16px 40px;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--ink);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .toolbar button.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .toolbar a:hover,
+    .toolbar button:hover {
+      opacity: 0.92;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      padding: 36px 42px;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+
+    header h1 {
+      font-size: 26px;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .role {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 3px;
+    }
+
+    .contact {
+      margin-top: 8px;
+      font-size: 12.2px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+    }
+
+    .contact a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+
+    .contact a:hover {
+      border-bottom-color: var(--accent);
+      color: var(--accent);
+    }
+
+    section {
+      margin-bottom: 14px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 3px;
+      margin-bottom: 8px;
+    }
+
+    .summary {
+      color: #1e293b;
+      font-size: 12.8px;
+    }
+
+    .skills-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 4px;
+      font-size: 12.6px;
+    }
+
+    .skills-list strong {
+      color: var(--ink);
+    }
+
+    .item {
+      margin-bottom: 10px;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--ink);
+    }
+
+    .item-tech {
+      font-weight: 400;
+      font-size: 11.8px;
+      color: var(--muted);
+    }
+
+    .item-links {
+      font-size: 11.8px;
+      white-space: nowrap;
+    }
+
+    .item-links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .item-links a:hover {
+      text-decoration: underline;
+    }
+
+    ul {
+      margin-top: 3px;
+      padding-left: 17px;
+      font-size: 12.4px;
+      color: #1e293b;
+    }
+
+    li {
+      margin-bottom: 2px;
+    }
+
+    .edu-meta {
+      font-size: 12.4px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 24px 20px;
+      }
+      .item-head {
+        flex-direction: column;
+        gap: 2px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+        font-size: 12.2px;
+      }
+      .toolbar {
+        display: none;
+      }
+      .page {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 18px 24px;
+        max-width: none;
+      }
+      a {
+        color: inherit !important;
+        text-decoration: none !important;
+      }
+      @page {
+        margin: 10mm 12mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">← Back to Portfolio</a>
+    <button type="button" class="primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>HEMANTH M</h1>
+      <div class="role">Final-Year BCA Student · Aspiring IT &amp; Software Professional</div>
+      <div class="contact">
+        <span>Mysuru, Karnataka</span>
+        <a href="mailto:hemanthhemu7406@gmail.com">hemanthhemu7406@gmail.com</a>
+        <a href="https://hemanthhemu7.github.io" target="_blank" rel="noopener noreferrer">hemanthhemu7.github.io</a>
+        <a href="https://github.com/Hemanthhemu7" target="_blank" rel="noopener noreferrer">github.com/Hemanthhemu7</a>
+        <a href="https://www.linkedin.com/in/hemanth-m-0b1767440" target="_blank" rel="noopener noreferrer">linkedin.com/in/hemanth-m-0b1767440</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">
+        Final-year Bachelor of Computer Applications (BCA) student focused on building practical IT support tools, full-stack Python web apps, and responsive browser applications. Experienced with Flask, SQLite, REST APIs, HTML/CSS/JavaScript, automated <code>pytest</code> testing, and GitHub Actions CI. Seeking an entry-level IT role or software development internship.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-list">
+        <div><strong>Languages &amp; Web:</strong> Python 3, Flask, HTML5, CSS3, JavaScript (ES6+), Jinja2</div>
+        <div><strong>Data &amp; APIs:</strong> SQLite, SQL, REST APIs, JSON File Handling, Local Storage API</div>
+        <div><strong>Tools &amp; Testing:</strong> Git, GitHub, GitHub Actions (CI), GitHub Pages, pytest, VS Code, Microsoft Office (Word, Excel, PowerPoint)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Flask IT Help Desk &amp; REST API <span class="item-tech">· Python, Flask, SQLite, pytest, GitHub Actions</span></div>
+          <div class="item-links">
+            <a href="https://github.com/Hemanthhemu7/flask-help-desk" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </div>
+        <ul>
+          <li>Built a full-stack ticket management portal with hashed password authentication and server-enforced role-based access control (Admin, Employee, Technician).</li>
+          <li>Implemented JSON REST API endpoints, parameterized SQLite queries, ticket comments, status updates, and CSV export.</li>
+          <li>Backed core workflows with automated <code>pytest</code> unit/integration tests running on GitHub Actions CI.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">IT Help Desk Management System <span class="item-tech">· HTML5, CSS3, JavaScript, Local Storage</span></div>
+          <div class="item-links">
+            <a href="https://hemanthhemu7.github.io/it-help-desk-management-system/" target="_blank" rel="noopener noreferrer">Live Demo</a> ·
+            <a href="https://github.com/Hemanthhemu7/it-help-desk-management-system" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </div>
+        <ul>
+          <li>Created a responsive, role-based ticket dashboard with priority tracking, analytics summaries, comments, notifications, and activity logs.</li>
+          <li>Added printable reports, CSV export, and JSON backup/restore for client-side data persistence.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Task Manager App <span class="item-tech">· HTML5, CSS3, JavaScript, Local Storage</span></div>
+          <div class="item-links">
+            <a href="https://hemanthhemu7.github.io/task-manager-app/" target="_blank" rel="noopener noreferrer">Live Demo</a> ·
+            <a href="https://github.com/Hemanthhemu7/task-manager-app" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </div>
+        <ul>
+          <li>Developed a task planner with priorities, due dates, overdue alerts, dark/light theme toggle, search/filters, CSV export, and JSON backup/restore.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Job Application Tracker <span class="item-tech">· HTML5, CSS3, JavaScript, Local Storage</span></div>
+          <div class="item-links">
+            <a href="https://hemanthhemu7.github.io/job-application-tracker/" target="_blank" rel="noopener noreferrer">Live Demo</a> ·
+            <a href="https://github.com/Hemanthhemu7/job-application-tracker" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </div>
+        <ul>
+          <li>Built a dashboard to log job applications, track interview stages, and filter/search records with persistent browser storage.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Student Management Web App <span class="item-tech">· HTML5, CSS3, JavaScript</span></div>
+          <div class="item-links">
+            <a href="https://hemanthhemu7.github.io/student-management-html/" target="_blank" rel="noopener noreferrer">Live Demo</a> ·
+            <a href="https://github.com/Hemanthhemu7/student-management-html" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </div>
+        <ul>
+          <li>Implemented a responsive CRUD web app with validation, real-time search, sorting, and CSV export.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Python CLI Utilities <span class="item-tech">· Python 3, JSON, pytest, GitHub Actions</span></div>
+          <div class="item-links">
+            <a href="https://github.com/Hemanthhemu7/python-expense-tracker" target="_blank" rel="noopener noreferrer">Expense Tracker</a> ·
+            <a href="https://github.com/Hemanthhemu7/student-management-system" target="_blank" rel="noopener noreferrer">Student System</a> ·
+            <a href="https://github.com/Hemanthhemu7/python-calculator" target="_blank" rel="noopener noreferrer">Calculator</a>
+          </div>
+        </div>
+        <ul>
+          <li><strong>Expense Tracker:</strong> JSON storage, category summaries, monthly reports, TXT export, and backup/restore.</li>
+          <li><strong>Student Management System:</strong> Menu-driven CLI with duplicate prevention, marks management, and JSON persistence.</li>
+          <li><strong>Calculator:</strong> Arithmetic, modulo, power, input validation, and division-by-zero protection.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Bachelor of Computer Applications (BCA) — 6th Semester</div>
+          <div class="item-tech">Final Year</div>
+        </div>
+        <div class="edu-meta">Sapient College Of Commerce And Management · University of Mysore · Mysuru, Karnataka</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
